@@ -33,4 +33,5 @@ dependencies {
 ```
 Replace v1.0 with the latest [Release](https://github.com/knightzmc/spigotmenus/releases) or a commit tag
 
+You can then either shade the library in, or add SpigotMenus to your dependencies in plugin.yml and put a compiled Jar into your plugins directory. More details on this in
 And there you go! You're ready to start using SpigotMenus.

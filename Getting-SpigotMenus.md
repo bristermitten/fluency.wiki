@@ -28,7 +28,7 @@ dependencies {
 	<dependency>
 	    <groupId>com.github.knightzmc</groupId>
 	    <artifactId>spigotmenus</artifactId>
-	    <version>v1.0</version>
+	    <version>v1.0.1</version>
 	</dependency>
 ```
 Replace v1.0 with the latest [Release](https://github.com/knightzmc/spigotmenus/releases) or a commit tag

@@ -11,7 +11,7 @@ repositories {
 
 ```groovy
 dependencies {
-	implementation 'com.github.knightzmc:spigotmenus:v1.0'
+	implementation 'com.github.knightzmc:fluency:aecd2b9098'
 }
 ```
 
